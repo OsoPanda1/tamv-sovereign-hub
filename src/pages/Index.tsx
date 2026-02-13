@@ -1,5 +1,7 @@
 import { Navbar } from '@/components/tamv/Navbar';
 import { HeroSection } from '@/components/tamv/HeroSection';
+import { LiveActivityBar } from '@/components/tamv/LiveActivityBar';
+import { EcosystemHub } from '@/components/tamv/EcosystemHub';
 import { FeedSection } from '@/components/tamv/FeedSection';
 import { DreamSpacesSection } from '@/components/tamv/DreamSpacesSection';
 import { WalletSection } from '@/components/tamv/WalletSection';
@@ -19,10 +21,16 @@ const Index = () => {
 
       {/* Main Content */}
       <main className="relative z-10">
-        {/* Hero - Visual First */}
+        {/* Hero - Immersive Ecosystem Portal */}
         <HeroSection />
 
-        {/* Feed Social - Primer Plano Visual */}
+        {/* Live System Status Bar */}
+        <LiveActivityBar />
+
+        {/* Ecosystem Hub - All 12 Modules */}
+        <EcosystemHub />
+
+        {/* Trending Content Feed */}
         <FeedSection />
 
         {/* DreamSpaces - Metaverso XR */}
