@@ -1,0 +1,22 @@
+{
+  "protocol": "tamv-federation-v1",
+  "nodeId": "tamv.sovereign-hub",
+  "repository": "OsoPanda1/tamv-sovereign-hub",
+  "role": "product",
+  "version": "0.1.0",
+  "description": "Commercial product node for bundle manifests, release packaging and license metadata.",
+  "capabilities": ["product-bundling", "release-manifest", "license-packaging"],
+  "channels": {
+    "publishes": ["NODE_HEARTBEAT", "PRODUCT_BUNDLE_READY"],
+    "subscribes": ["PDF_READY", "ASSET_READY", "QUALITY_SCORE_REPORTED"]
+  },
+  "state": {
+    "mode": "active",
+    "persistence": ".tamv/state/events.jsonl",
+    "heartbeat": "manual-or-scheduled"
+  },
+  "links": {
+    "orchestrator": "OsoPanda1/tamv-orchestrator",
+    "protocol": "tamv-federation-v1"
+  }
+}
